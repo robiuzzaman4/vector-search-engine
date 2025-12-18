@@ -54,5 +54,5 @@ function generateData(count: number) {
 }
 
 const data = generateData(1000);
-fs.writeFileSync("products.json", JSON.stringify(data, null, 2));
+fs.writeFileSync("./src/data/products.json", JSON.stringify(data, null, 2));
 console.log("Successfully generated products.json with 1000 items!");

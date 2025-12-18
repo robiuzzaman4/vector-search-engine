@@ -1,6 +1,6 @@
 import { MongoClient } from "mongodb";
 import { pipeline } from "@huggingface/transformers";
-import productsData from "../../products.json";
+import productsData from "../data/products.json";
 
 interface Product {
   name: string;
